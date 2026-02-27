@@ -1,0 +1,9 @@
+{
+  "id": "quest-adaptive",
+  "label": "Adaptacyjny",
+  "description": "System sugeruje na podstawie Twoich wyników — uczy tam gdzie jesteś najsłabszy.",
+  "icon": "Brain",
+  "group": "quest",
+  "defaultEnabled": false,
+  "repo": "https://github.com/BrainEduPlay/ep-BRAIN-QUEST/tree/main/src/plugins/quest-adaptive"
+}
